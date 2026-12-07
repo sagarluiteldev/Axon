@@ -1,0 +1,293 @@
+@import "tailwindcss";
+
+:root {
+  --color-cream: #f0efe9;
+  --color-cream-65: #f0efe9a6;
+  --color-cream-40: #f0efe966;
+  --color-linen: #e7e5dc;
+  --color-coal: #292929;
+  --color-coal-15: #29292926;
+  --color-graphite: #606060;
+  --color-graphite-50: #60606080;
+  --color-graphite-30: #6060604d;
+  --color-graphite-20: #60606033;
+  --color-marigold: #00cc99;
+  --color-marigold-20: #00cc9933;
+  --color-black: #000000;
+  --color-black-60: #0000009c;
+  --color-black-18: #0000002e;
+  --color-black-10: #0000001a;
+  --color-white: #ffffff;
+  --color-white-27: #ffffff45;
+  --color-silver: #d9d9d9;
+  --color-image-overlay: #1414148c;
+
+  --container-max-width: 1792px;
+  --section-padding: 2.5rem;
+  --section-gap: 1.25rem;
+  --space-xxs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-s: 0.75rem;
+  --space-base: 1rem;
+  --space-m: 1.25rem;
+  --space-l: 1.5rem;
+  --space-xl: 2rem;
+  --space-xxl: 2.5rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 10rem;
+  --space-6xl: 13rem;
+  --space-7xl: 20rem;
+  --space-8xl: 24rem;
+
+  --radius-xxs: 2px;
+  --radius-xs: 5px;
+  --radius-s: 7px;
+  --radius-m: 10px;
+  --radius-l: 15px;
+  --radius-menu: 20px;
+  --radius-xl: 50px;
+  --radius-pill: 50%;
+  --radius-round: 999px;
+
+  --font-display-l: 8.125rem;
+  --font-display: 4.125rem;
+  --font-h1: 3.5625rem;
+  --font-h2: 3rem;
+  --font-h3: 2.5rem;
+  --font-h4: 2.0625rem;
+  --font-h5: 1.75rem;
+  --font-h6: 1.4375rem;
+  --font-stat: 3.5rem;
+  --font-error: 25rem;
+  --font-body-lg: 1.1875rem;
+  --font-body: 1rem;
+  --font-body-sm: 0.875rem;
+  --font-caption: 0.75rem;
+}
+
+@theme inline {
+  --color-cream: var(--color-cream);
+  --color-linen: var(--color-linen);
+  --color-coal: var(--color-coal);
+  --color-graphite: var(--color-graphite);
+  --color-marigold: var(--color-marigold);
+  --font-sans: "TikTok Sans", system-ui, -apple-system, sans-serif;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-coal);
+  font-family: "TikTok Sans", system-ui, sans-serif;
+  font-size: var(--font-body);
+  line-height: 150%;
+  font-weight: 400;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.site-container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-inline: auto;
+  padding-inline: var(--section-padding);
+}
+
+.text-display-xl {
+  font-size: var(--font-display-l);
+  line-height: 100%;
+  letter-spacing: -0.1625rem;
+  font-weight: 400;
+}
+
+.text-display {
+  font-size: var(--font-display);
+  line-height: 109%;
+  letter-spacing: -0.065em;
+  font-weight: 400;
+}
+
+.text-h1 {
+  font-size: var(--font-h1);
+  line-height: 109%;
+  letter-spacing: -0.05em;
+  font-weight: 400;
+}
+
+.text-h2 {
+  font-size: var(--font-h2);
+  line-height: 118.33%;
+  letter-spacing: -0.04em;
+  font-weight: 400;
+}
+
+.text-h3 {
+  font-size: var(--font-h3);
+  line-height: 110%;
+  letter-spacing: -0.03em;
+  font-weight: 400;
+}
+
+.text-h4 {
+  font-size: var(--font-h4);
+  line-height: 124.85%;
+  letter-spacing: -0.03em;
+  font-weight: 400;
+}
+
+.text-h5 {
+  font-size: var(--font-h5);
+  line-height: 121%;
+  letter-spacing: -0.3px;
+  font-weight: 400;
+}
+
+.text-h6 {
+  font-size: var(--font-h6);
+  line-height: 137.39%;
+  letter-spacing: -0.3px;
+  font-weight: 400;
+}
+
+.text-stat {
+  font-size: var(--font-stat);
+  line-height: 100%;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Primary pill button dual-line character roll */
+.primary-button-text-roll {
+  display: inline-flex;
+  align-items: center;
+  height: 1.2em;
+  line-height: 1.2;
+  white-space: pre;
+  text-shadow: 0 1lh currentColor;
+  overflow: hidden;
+}
+
+/* Path pin pulse matching Webflow IX3 (ring 0.8s, halo 0.65s) */
+@keyframes pinRingBreathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.35;
+  }
+}
+
+@keyframes pinHaloBreathe {
+  0%, 100% {
+    transform: scale(0.84);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0.25;
+  }
+}
+
+.path-pin-ring {
+  transform-origin: 20px 20px;
+  animation: pinRingBreathe 1.6s ease-in-out infinite;
+}
+
+.path-pin-halo {
+  transform-origin: 20px 20px;
+  animation: pinHaloBreathe 1.3s ease-in-out infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media screen and (max-width: 991px) {
+  .site-container {
+    padding-inline: 1.5rem;
+  }
+  .text-display {
+    font-size: 3.125rem;
+  }
+  .text-h1 {
+    font-size: 2.75rem;
+  }
+  .text-h2 {
+    font-size: 2.35rem;
+  }
+  .text-h3 {
+    font-size: 2.15rem;
+  }
+  .text-h4 {
+    font-size: 1.85rem;
+  }
+  .text-stat {
+    font-size: 3rem;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .site-container {
+    padding-inline: 1.125rem;
+  }
+  .text-display {
+    font-size: 2.375rem;
+  }
+  .text-h1 {
+    font-size: 2rem;
+  }
+  .text-h2 {
+    font-size: 2rem;
+    line-height: 118%;
+    letter-spacing: -0.03em;
+  }
+  .text-h3 {
+    font-size: 1.75rem;
+  }
+  .text-h4 {
+    font-size: 1.5rem;
+  }
+  .text-h5 {
+    font-size: 1.3rem;
+  }
+  .text-h6 {
+    font-size: 1.15rem;
+  }
+  .text-stat {
+    font-size: 2.5rem;
+  }
+  .text-display-xl {
+    font-size: 4.5rem;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .site-container {
+    padding-inline: 1rem;
+  }
+  .text-display {
+    font-size: 2rem;
+    letter-spacing: -0.04em;
+  }
+  .text-h1 {
+    font-size: 1.85rem;
+  }
+  .text-display-xl {
+    font-size: 3.75rem;
+  }
+}
